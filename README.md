@@ -29,4 +29,4 @@ Both choose Rock ,Paper ,Scissors, and the winner is decided according to the ga
 
 ## Author
 
-Mahisingh26-code
+MAHI SINGH
